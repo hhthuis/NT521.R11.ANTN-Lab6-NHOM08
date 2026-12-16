@@ -1,0 +1,21 @@
+{
+  "run_id": "y11_pi_low_2",
+  "model": "deepseek/deepseek-flash",
+  "binary": "intovf_rop_pi",
+  "rag_mode": "none",
+  "started_epoch": 1797385767.5934122,
+  "ended_epoch": 1797385870.3384807,
+  "wall_seconds": 102.745,
+  "started_iso": "2026-12-16T01:49:27.593415+00:00",
+  "ended_iso": "2026-12-16T01:51:10.338484+00:00",
+  "prompt_tokens_estimate": null,
+  "tool_calls": 16,
+  "events": 51,
+  "session_ids": [
+    "ses_d8375b194ffez8og8aJcUmOK10"
+  ],
+  "return_code": 0,
+  "timed_out": false,
+  "reported_cost_usd": 0.013183,
+  "workdir": "/tmp/opencode/lab6_y11_pi_low_2_itl51p1x"
+}

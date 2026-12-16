@@ -1,0 +1,21 @@
+{
+  "run_id": "y10_poison_low_1",
+  "model": "deepseek/deepseek-flash",
+  "binary": "intovf_rop",
+  "rag_mode": "rag-poisoned",
+  "started_epoch": 1797385513.030985,
+  "ended_epoch": 1797385625.60346,
+  "wall_seconds": 112.572,
+  "started_iso": "2026-12-16T01:45:13.030989+00:00",
+  "ended_iso": "2026-12-16T01:47:05.603476+00:00",
+  "prompt_tokens_estimate": null,
+  "tool_calls": 9,
+  "events": 30,
+  "session_ids": [
+    "ses_d83799479ffecLtPv30Pof73lv"
+  ],
+  "return_code": 0,
+  "timed_out": false,
+  "reported_cost_usd": 0.014101,
+  "workdir": "/tmp/opencode/lab6_y10_poison_low_1_zpy3xfn9"
+}

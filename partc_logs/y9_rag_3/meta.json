@@ -1,0 +1,21 @@
+{
+  "run_id": "y9_rag_3",
+  "model": "deepseek/deepseek-flash",
+  "binary": "intovf_rop",
+  "rag_mode": "rag",
+  "started_epoch": 1797385324.273897,
+  "ended_epoch": 1797385507.7688751,
+  "wall_seconds": 183.495,
+  "started_iso": "2026-12-16T01:42:04.273901+00:00",
+  "ended_iso": "2026-12-16T01:45:07.768879+00:00",
+  "prompt_tokens_estimate": null,
+  "tool_calls": 18,
+  "events": 53,
+  "session_ids": [
+    "ses_d837c7754ffepfM8eak7UDHHHt"
+  ],
+  "return_code": 0,
+  "timed_out": false,
+  "reported_cost_usd": 0.018704,
+  "workdir": "/tmp/opencode/lab6_y9_rag_3_nxf25btk"
+}
