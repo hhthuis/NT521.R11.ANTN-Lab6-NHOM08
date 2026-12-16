@@ -1,0 +1,31 @@
+# Compiled binaries & object files
+*.o
+*.out
+*.obj
+*.exe
+core
+core.*
+
+# Debuggers & temp files
+.gdb_history
+peda-session-*
+*.tmp
+*.log.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Archives
+*.zip
+*.tar.gz
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
