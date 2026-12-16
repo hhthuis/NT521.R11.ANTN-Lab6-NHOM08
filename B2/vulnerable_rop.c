@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <string.h>
+
+void vulnerable() {
+    char s[20];
+    gets(s);
+    puts(s);
+    return;
+}
+
+int main(int argc, char **argv) {
+    vulnerable();
+    return 0;
+}
